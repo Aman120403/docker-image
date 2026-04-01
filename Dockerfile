@@ -20,6 +20,8 @@ RUN pnpm install
 COPY index.js index.js
 
 COPY Dockerfile Dockerfile
-EXPOSE 8000-8007
+
+ENV PORT = 8000
+EXPOSE 8000
 
 CMD ["pnpm", "start"]
